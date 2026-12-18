@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi, I'm Cédric Lawde 👋
 
-<!--
-**CedricLawde/CedricLawde** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Music, technology and endless curiosity.
 
-Here are some ideas to get you started:
+I'm a Belgian composer, music producer, educator and multidisciplinary creator.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I've been composing music since 1996, with a particular fascination for vintage synthesizers, electronic instruments and sound synthesis.
+
+I'm not a software engineer by profession. I approach software development as a creative tool.
+
+Through **Geranium Production**, I explore the intersection of music, software, visual arts and emerging technologies.
+
+## My areas of interest
+
+- 🎵 Music composition & production
+- 🎹 Vintage synthesizers & electronic instruments
+- 🎛️ Audio plugins & virtual instruments
+- 🎬 Blender, 3D animation & music videos
+- 💻 Python, programming & artificial intelligence
+- 📚 Education & communication
+
+## Featured project
+
+### [RITMO-6](https://github.com/CedricLawde/RITMO-6)
+
+A free, open-source virtual drum machine inspired by the pioneering spirit of the EKO ComputeRhythm.
+
+[Visit Geranium Production](https://www.geraniumproduction.be/)
+
+---
+
+*I don't learn technology for the sake of technology. I learn it for what it allows me to create.*
